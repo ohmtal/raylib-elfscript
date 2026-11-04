@@ -23,9 +23,7 @@ cmake --build build
 
 ![Lights](./docu/Screenshot_2026-06-29_16-07-31.png)
     
-## First Script assets/main.cs
-
-If you wonder why the the script file ends with .cs. This is not CSharp it's CScript (back from 1999).
+## Hello World Script: assets/hello.elf
 
 ![Basic Window](./docu/Screenshot_2026-06-16_02-47-32.png)
 
